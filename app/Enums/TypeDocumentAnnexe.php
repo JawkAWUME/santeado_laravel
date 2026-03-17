@@ -1,0 +1,11 @@
+<?php
+
+namespace App\Enums;
+
+enum TypeDocumentAnnexe: string
+{
+    case CONSENTEMENT_ECLAIRE = 'CONSENTEMENT_ECLAIRE';
+    case FICHE_LIAISON = 'FICHE_LIAISON';
+    case ORDONNANCE_SORTIE = 'ORDONNANCE_SORTIE';
+    case FICHIER_MEDICAL_ANNEXE = 'FICHIER_MEDICAL_ANNEXE';
+}
